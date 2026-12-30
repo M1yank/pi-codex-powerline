@@ -1,0 +1,20 @@
+{
+  "name": "pi-codex-powerline",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Codex quota and current session ID in the Pi Powerline footer",
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": { "test": "node --test test/*.test.js" },
+  "keywords": ["pi-package", "pi-extension", "codex", "powerline"],
+  "license": "MIT",
+  "peerDependencies": { "@earendil-works/pi-tui": "*" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/M1yank/pi-codex-powerline.git"
+  },
+  "files": ["index.js", "quota.js", "session-id.js", "README.md", "LICENSE"],
+  "pi": {
+    "extensions": ["./index.js", "./session-id.js"]
+  }
+}
